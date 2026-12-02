@@ -238,3 +238,29 @@ tw.tradingview.com##.content-jr14r9WO.content-CScppXCg.apply-overflow-tooltip--c
 
 ouo.io##+js(trusted-click-element, when-visible:#captcha button:not([disabled]):not(.disabled), , 1000)
 ouo.io##+js(trusted-click-element, 'xpath://form//button[not(@disabled) and (normalize-space(.)="Get Link" or normalize-space(.)="GET LINK")]', , 1000)
+
+! 2026年5月3日 https://pig69.com
+##.banner-left-fixed.banner-left-location
+
+! 2026年5月10日 https://blackwidof.org
+##.banner-right-fixed.banner-right-location
+
+! 2026年6月6日 https://video.dmm.co.jp
+video.dmm.co.jp##.cds-deliver-tags > iframe
+
+! 2026年6月26日 https://search.gamer.com.tw
+search.gamer.com.tw##.select-none.h-\[600px\].bg-\[\#e9e9e9\].text-center.p-4\.5.center
+
+! 2026年7月1日 https://apk.tw
+apk.tw###aswift_1
+
+! 2026年7月7日 https://tw.tradingview.com
+tw.tradingview.com##.content-jr14r9WO.content-CScppXCg.apply-overflow-tooltip--check-children.apply-overflow-tooltip--allow-text.apply-overflow-tooltip
+
+! 2026年8月12日 https://24h.pchome.com.tw
+||img.pchome.com.tw/fs/img/h24/new/index/v1/images/img/new-member2024-2.png$image
+||img.pchome.com.tw/fs/img/h24/new/index/v1/images/img/mobile_loading.svg$image
+24h.pchome.com.tw##.btn__circular--white.btn__circular
+
+avbase.net##span.ml-1:has-text(/^\((SOD女子社員|舞ワイフ|豊彦)\)$/):remove()
+avbase.net##img[data-slot="avatar-image"][alt]:remove-attr(alt)
